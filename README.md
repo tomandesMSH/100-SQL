@@ -34,7 +34,11 @@ herce konkrétního filmu i všechny filmy konkrétního herce. U každého obsa
 
 ## 8. Domácí spotřebiče
 
-Vytvořte návrh databáze pro obchod se spotřebiči. Potřebujeme evidovat název výrobku, výrobce, kategorii, cenu, příkon a záruční dobu. Navrhněte také možnost zjistit všechny výrobky určitého výrobce.
+Vytvořte návrh d
+
+
+
+atabáze pro obchod se spotřebiči. Potřebujeme evidovat název výrobku, výrobce, kategorii, cenu, příkon a záruční dobu. Navrhněte také možnost zjistit všechny výrobky určitého výrobce.
 
 ## 9. Knihovna a čtenáři
 
