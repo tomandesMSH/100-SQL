@@ -4,7 +4,7 @@ CREATE TABLE hry (
     rok_vydani INT,
     zanr VARCHAR(50),
     vekove_omezeni INT,
-    vyvojari VARCHAR(100),
+    vyvojari VARCHAR(100)
 )
 
 INSERT INTO hry (id, nazev, rok_vydani, zanr, vekove_omezeni, vyvojari) VALUES
