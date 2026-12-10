@@ -36,8 +36,6 @@ CREATE TABLE rezervace (
     FOREIGN KEY (ctenar_id) REFERENCES ctenari(id)
 );
 
--------------------------------------------------------------------
-
 INSERT INTO tituly (id, nazev, autor) VALUES
 (1, "Babicka", "Bozena Nemcova"),
 (2, "Harry Potter a Kamen mudrcu", "J.K. Rowling");
